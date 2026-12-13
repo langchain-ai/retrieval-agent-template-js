@@ -17,7 +17,7 @@
     "format": "prettier --write ."
   },
   "dependencies": {
-    "@elastic/elasticsearch": "^9.5.1",
+    "@elastic/elasticsearch": "^9.6.0",
     "@langchain/anthropic": "^1.5.12",
     "@langchain/cohere": "^1.1.0",
     "@langchain/community": "^1.1.29",

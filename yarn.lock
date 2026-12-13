@@ -549,21 +549,20 @@
   resolved "https://registry.yarnpkg.com/@dual-bundle/import-meta-resolve/-/import-meta-resolve-4.2.1.tgz#cd0b25b3808cd9e684cd6cd549bbf8e1dcf05ee7"
   integrity sha512-id+7YRUgoUX6CgV0DtuhirQWodeeA7Lf4i2x71JS/vtA5pRb/hIGWlw+G6MeXvsM+MXrz0VAydTGElX1rAfgPg==
 
-"@elastic/elasticsearch@^9.5.1":
-  version "9.5.1"
-  resolved "https://registry.yarnpkg.com/@elastic/elasticsearch/-/elasticsearch-9.5.1.tgz#99566332aad4f2dc12e9fd0b2d87afb71e49591d"
-  integrity sha512-2ZZqCmgGPjSYn+OphFRYm9g46KVINA0i8fRmlPHJC60RvJeFB6NSHO0nKKOOYhm3WRXyGkLu1xkdXe724fnmnA==
+"@elastic/elasticsearch@^9.6.0":
+  version "9.6.0"
+  resolved "https://registry.yarnpkg.com/@elastic/elasticsearch/-/elasticsearch-9.6.0.tgz#3aa38202ab60e1fef414554a24cd8b4e1882ab06"
+  integrity sha512-QTA3wllXPKHd57jPw8q9W2uUN8VSWlvdoQeGFmU5eMpdGlRwk908PDizbmE0HIcLO9B6D5uXaOjpwWorJj/8UA==
   dependencies:
-    "@elastic/transport" "^9.4.0"
+    "@elastic/transport" "^9.6.0"
     tslib "^2.4.0"
 
-"@elastic/transport@^9.4.0":
-  version "9.4.0"
-  resolved "https://registry.npmjs.org/@elastic/transport/-/transport-9.4.0.tgz#728477a0ccf506bae14c418d72e461240fbbaf17"
-  integrity sha512-/lE1rEPoXWjbQD1pAFyI/zZuMU1XdsxYgfZIAbQGgDabhinKYpZbQh6Qc/dYS6tEPxHOqlJ/WSQvSHZap4+I+w==
+"@elastic/transport@^9.6.0":
+  version "9.6.2"
+  resolved "https://registry.yarnpkg.com/@elastic/transport/-/transport-9.6.2.tgz#27cff90d46edab20d9e304894c927e2bcfe8d58d"
+  integrity sha512-Te9EHIGMz1/nHmDhmoa8zcO0SERT06L4YNB7K6Erjjdv347qTQbC3XG1m7iYFO5Bk8mTBKqc2A+k7hMkkSptMA==
   dependencies:
     "@opentelemetry/api" "1.x"
-    "@opentelemetry/core" "2.x"
     debug "^4.4.1"
     hpagent "^1.2.0"
     ms "^2.1.3"
@@ -1131,18 +1130,6 @@
   version "1.9.0"
   resolved "https://registry.npmjs.org/@opentelemetry/api/-/api-1.9.0.tgz#d03eba68273dc0f7509e2a3d5cba21eae10379fe"
   integrity sha512-3giAOQvZiH5F9bMlMiv8+GSPMeqg0dbaeo58/0SlA9sxSqZhnUtxzX9/2FzyhS9sWQf5S0GJE0AKBrFqjpeYcg==
-
-"@opentelemetry/core@2.x":
-  version "2.10.0"
-  resolved "https://registry.npmjs.org/@opentelemetry/core/-/core-2.10.0.tgz#aa77f7138e74ba5399d5f3bb0deade0c168f00b2"
-  integrity sha512-/wNZ8twnEQQA4HoHu22+vcsdru6pWPWxW+7w+FlxT6Id7PE/WIbZmVKkte+PF72e0F2dnImFeHD2syyE1Mw6MQ==
-  dependencies:
-    "@opentelemetry/semantic-conventions" "^1.29.0"
-
-"@opentelemetry/semantic-conventions@^1.29.0":
-  version "1.43.0"
-  resolved "https://registry.npmjs.org/@opentelemetry/semantic-conventions/-/semantic-conventions-1.43.0.tgz#f3f467e36c27332f0e735ec86cdcd78dd6f27865"
-  integrity sha512-eSYWTm620tTk45EKSedaUL8MFYI8hW164hIXsgIHyxu3VobUB3fFCu5t0hQby6OoWRPsG1KkKUG2M5UadiLiVg==
 
 "@parcel/watcher-android-arm64@2.6.0":
   version "2.6.0"
