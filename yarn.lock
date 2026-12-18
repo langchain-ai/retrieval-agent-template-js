@@ -549,10 +549,10 @@
   resolved "https://registry.yarnpkg.com/@dual-bundle/import-meta-resolve/-/import-meta-resolve-4.2.1.tgz#cd0b25b3808cd9e684cd6cd549bbf8e1dcf05ee7"
   integrity sha512-id+7YRUgoUX6CgV0DtuhirQWodeeA7Lf4i2x71JS/vtA5pRb/hIGWlw+G6MeXvsM+MXrz0VAydTGElX1rAfgPg==
 
-"@elastic/elasticsearch@^9.6.0":
-  version "9.6.0"
-  resolved "https://registry.yarnpkg.com/@elastic/elasticsearch/-/elasticsearch-9.6.0.tgz#3aa38202ab60e1fef414554a24cd8b4e1882ab06"
-  integrity sha512-QTA3wllXPKHd57jPw8q9W2uUN8VSWlvdoQeGFmU5eMpdGlRwk908PDizbmE0HIcLO9B6D5uXaOjpwWorJj/8UA==
+"@elastic/elasticsearch@^9.6.1":
+  version "9.6.1"
+  resolved "https://registry.yarnpkg.com/@elastic/elasticsearch/-/elasticsearch-9.6.1.tgz#e05b152974702dc1fed88391ac40ab945a0b9ec6"
+  integrity sha512-5ZSvoH5qv7nEVsY7X9Slikqp8MI5HV8+st9BIMkAdo180RT193UzXOIrG5u/GQUQL1rDigHq5TY14PTBQgwuCQ==
   dependencies:
     "@elastic/transport" "^9.6.0"
     tslib "^2.4.0"
