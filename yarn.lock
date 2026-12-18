@@ -1063,14 +1063,14 @@
     openai "^7.5.0"
     zod "^3.25.76 || ^4"
 
-"@langchain/openai@^1.4.1", "@langchain/openai@^1.8.2":
-  version "1.8.2"
-  resolved "https://registry.yarnpkg.com/@langchain/openai/-/openai-1.8.2.tgz#e4412e6b1afad724adf47a93e0943b893675e7df"
-  integrity sha512-pA0ns3ikApRpCbvrShDqmIkPisbbZ3Ygr1HSsmJdrl+gqkVBeLKxS+P0c+DIpzXKoGVg0nuvQCb/ZXLM5Ti+iw==
+"@langchain/openai@^1.4.1", "@langchain/openai@^1.8.6":
+  version "1.8.6"
+  resolved "https://registry.yarnpkg.com/@langchain/openai/-/openai-1.8.6.tgz#b56cea00cee3d4676278dea62aa268bd9838cc77"
+  integrity sha512-Z1/UuKzrTF4F2gSDSjembR0+LT+UtRF1wnaEf6w0cGyfNwhpcZs59lN8txHf76UcsVnvm7FAf0ym0KltmPy8mg==
   dependencies:
     js-tiktoken "^1.0.12"
     openai "^7.47.0"
-    zod "^3.25.76 || ^4"
+    zod "^4.6.6"
 
 "@langchain/pinecone@^1.0.3":
   version "1.0.3"
