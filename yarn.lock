@@ -1215,10 +1215,10 @@
     "@parcel/watcher-win32-arm64" "2.6.0"
     "@parcel/watcher-win32-x64" "2.6.0"
 
-"@pinecone-database/pinecone@^9.2.0":
-  version "9.2.0"
-  resolved "https://registry.yarnpkg.com/@pinecone-database/pinecone/-/pinecone-9.2.0.tgz#824bd053c77e830cb56ba52caf1d07fe7e5160d3"
-  integrity sha512-fk2v0nzNoP0MqnYkEilUkMr+cKEzet2csBnb5Tz9qrnwnW/Ft/wOGRWT+HxpTCGwkvA/cFxBld7QPJlTUSGCfw==
+"@pinecone-database/pinecone@^10.1.0":
+  version "10.1.0"
+  resolved "https://registry.yarnpkg.com/@pinecone-database/pinecone/-/pinecone-10.1.0.tgz#9fff4833392a53a7846d23eb9a925f7970989091"
+  integrity sha512-4QbGooZF9C9ykKBxSuAluS9ngnIcfqZBKljG4duYZ97u2tpXK7pWrMBh74Mhk7oLidmEzj9CaPSs6dO7vWb0rA==
 
 "@pkgr/core@^0.3.6":
   version "0.3.6"
